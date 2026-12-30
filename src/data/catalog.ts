@@ -1,21 +1,55 @@
 import { normalizeUrl, type Book, type Collection } from '@/lib/library';
 
 export const DEFAULT_COLLECTIONS: Collection[] = [
-  { id: 'Trono de Vidro', name: 'Trono de Vidro' },
-  { id: 'Harry Potter', name: 'Harry Potter' },
-  { id: 'Crepúsculo', name: 'Crepúsculo' },
+  { id: "Crepúsculo", name: "Crepúsculo" },
+  { id: "Harry Potter", name: "Harry Potter" },
+  { id: "100 Minutos", name: "100 Minutos" },
+  { id: "As Crônicas de Gelo e Fogo", name: "As Crônicas de Gelo e Fogo" },
+  { id: "The Beginning After the End", name: "The Beginning After the End" },
+  { id: "Diários do Vampiro", name: "Diários do Vampiro" },
+  { id: "As Crônicas de Nárnia", name: "As Crônicas de Nárnia" },
+  { id: "Cursos", name: "Cursos" },
+  { id: "O Senhor dos Anéis", name: "O Senhor dos Anéis" },
+  { id: "Ciclo da Herança", name: "Ciclo da Herança" },
+  { id: "Crônicas de Duna", name: "Crônicas de Duna" },
+  { id: "Jogos Vorazes", name: "Jogos Vorazes" },
+  { id: "As Crônicas do Subterrâneo", name: "As Crônicas do Subterrâneo" },
+  { id: "Trono de Vidro", name: "Trono de Vidro" },
+  { id: "Sherlock Holmes", name: "Sherlock Holmes" },
+  { id: "A Seleção", name: "A Seleção" },
+  { id: "As Peças Infernais", name: "As Peças Infernais" },
+  { id: "Fallen", name: "Fallen" },
+  { id: "A Saga dos Corvos", name: "A Saga dos Corvos" },
+  { id: "After", name: "After" },
+  { id: "John Green", name: "John Green" },
+  { id: "Percy Jackson e os Olimpianos", name: "Percy Jackson e os Olimpianos" },
+  { id: "Red Queen", name: "Red Queen" },
+  { id: "Os Deuses de Argard", name: "Os Deuses de Argard" },
+  { id: "Acotar", name: "Acotar" },
+  { id: "Entremundos", name: "Entremundos" },
+  { id: "Os Artifícios das Trevas", name: "Os Artifícios das Trevas" },
+  { id: "Uma Chama Entre as Cinzas", name: "Uma Chama Entre as Cinzas" },
+  { id: "A Maldição do Tigre", name: "A Maldição do Tigre" },
+  { id: "A Quinta Estação", name: "A Quinta Estação" },
+  { id: "A Rainha de Tearling", name: "A Rainha de Tearling" },
+  { id: "Assassin's creed", name: "Assassin's creed" },
+  { id: "Dragões de Éter", name: "Dragões de Éter" },
+  { id: "Trilogia Grisha", name: "Trilogia Grisha" },
+  { id: "Três Coroas Negras", name: "Três Coroas Negras" },
+  { id: "As Provações de Apolo", name: "As Provações de Apolo" },
+  { id: "Daywalker", name: "Daywalker" },
 ];
 
 
 // ─── Preloaded books ──────────────────────────────────────────────────────────
 // To add new books: copy one of the objects below and fill in the fields.
-// fileType: "epub" | "epub"
+// fileType: "pdf" | "epub"
 
 const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Crepúsculo ────────────────────────────────────────────────────────
   {
-    id: "01",
+    id: "1",
     title: "Crepúsculo",
     author: "Stephenie Meyer",
     fileType: "epub",
@@ -25,7 +59,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-03-25T00:00:00.000Z",
   },
   {
-    id: "02",
+    id: "2",
     title: "Lua Nova",
     author: "Stephenie Meyer",
     fileType: "epub",
@@ -35,7 +69,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-03-25T00:00:00.000Z",
   },
   {
-    id: "03",
+    id: "3",
     title: "Eclipse",
     author: "Stephenie Meyer",
     fileType: "epub",
@@ -45,7 +79,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-03-25T00:00:00.000Z",
   },
   {
-    id: "04",
+    id: "4",
     title: "Amanhecer",
     author: "Stephenie Meyer",
     fileType: "epub",
@@ -55,7 +89,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-03-25T00:00:00.000Z",
   },
   {
-    id: "05",
+    id: "5",
     title: "A Breve Segunda Vida",
     author: "Stephenie Meyer",
     fileType: "epub",
@@ -65,7 +99,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-03-25T00:00:00.000Z",
   },
   {
-    id: "06",
+    id: "6",
     title: "Vida e Morte Especial",
     author: "Stephenie Meyer",
     fileType: "epub",
@@ -75,7 +109,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-03-25T00:00:00.000Z",
   },
   {
-    id: "07",
+    id: "7",
     title: "Sol da Meia-Noite",
     author: "Stephenie Meyer",
     fileType: "epub",
@@ -87,7 +121,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Harry Potter ──────────────────────────────────────────────────────
   {
-    id: "08",
+    id: "8",
     title: "A Pedra Filosofal",
     author: "J. K. Rowling",
     fileType: "epub",
@@ -97,7 +131,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-03-25T00:00:00.000Z",
   },
   {
-    id: "09",
+    id: "9",
     title: "A Câmara Secreta",
     author: "J. K. Rowling",
     fileType: "epub",
@@ -758,7 +792,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   },
 
   {
-    id: "213",
+    id: "74",
     title: "A Última Porta",
     author: "C. S. Lewis",
     fileType: "epub",
@@ -768,7 +802,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   },
   // ── Cursos ────────────────────────────────────────────────────────────
   {
-    id: "74",
+    id: "75",
     title: "Degradê Limpo",
     author: "Barbeiro",
     fileType: "epub",
@@ -778,7 +812,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "75",
+    id: "76",
     title: "Conexão do Topo com o degradê",
     author: "Barbeiro",
     fileType: "epub",
@@ -788,7 +822,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "76",
+    id: "77",
     title: "15 Modelos Prontos",
     author: "Barbeiro",
     fileType: "epub",
@@ -798,7 +832,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "77",
+    id: "78",
     title: "Seu Degradê Limpo",
     author: "Barbeiro",
     fileType: "epub",
@@ -808,7 +842,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "78",
+    id: "79",
     title: "Demonstração Guiada",
     author: "Barbeiro",
     fileType: "epub",
@@ -820,7 +854,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── O Senhor dos Anéis ────────────────────────────────────────────────
   {
-    id: "79",
+    id: "80",
     title: "O Hobbit",
     author: "J. R. R. Tolkien",
     fileType: "epub",
@@ -830,7 +864,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "80",
+    id: "81",
     title: "A Sociedade do Anel",
     author: "J. R. R. Tolkien",
     fileType: "epub",
@@ -840,7 +874,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "81",
+    id: "82",
     title: "As Duas Torres",
     author: "J. R. R. Tolkien",
     fileType: "epub",
@@ -850,7 +884,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "82",
+    id: "83",
     title: "O Retorno do Rei",
     author: "J. R. R. Tolkien",
     fileType: "epub",
@@ -860,7 +894,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "83",
+    id: "84",
     title: "O Silmarillion",
     author: "J. R. R. Tolkien",
     fileType: "epub",
@@ -870,7 +904,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "84",
+    id: "85",
     title: "Contos Inacabados",
     author: "J. R. R. Tolkien",
     fileType: "epub",
@@ -880,7 +914,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "85",
+    id: "86",
     title: "Os Filhos de Húrin",
     author: "J. R. R. Tolkien",
     fileType: "epub",
@@ -890,7 +924,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "86",
+    id: "87",
     title: "Beren e Lúthien",
     author: "J. R. R. Tolkien",
     fileType: "epub",
@@ -900,7 +934,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "87",
+    id: "88",
     title: "A Queda de Gondolin",
     author: "J. R. R. Tolkien",
     fileType: "epub",
@@ -910,7 +944,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "88",
+    id: "89",
     title: "A Natureza da Terra-média",
     author: "J. R. R. Tolkien",
     fileType: "epub",
@@ -920,7 +954,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "89",
+    id: "90",
     title: "A Queda de Númenor",
     author: "J. R. R. Tolkien",
     fileType: "epub",
@@ -932,7 +966,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Ciclo da Herança ──────────────────────────────────────────────────
   {
-    id: "90",
+    id: "91",
     title: "Eragon",
     author: "Christopher Paolini",
     fileType: "epub",
@@ -942,7 +976,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "91",
+    id: "92",
     title: "Eldest",
     author: "Christopher Paolini",
     fileType: "epub",
@@ -952,7 +986,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "92",
+    id: "93",
     title: "Brisingr",
     author: "Christopher Paolini",
     fileType: "epub",
@@ -962,7 +996,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "93",
+    id: "94",
     title: "Herança",
     author: "Christopher Paolini",
     fileType: "pdf",
@@ -972,7 +1006,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "94",
+    id: "95",
     title: "O Garfo, a Bruxa e o Dragão",
     author: "Christopher Paolini",
     fileType: "epub",
@@ -982,7 +1016,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "95",
+    id: "96",
     title: "Murtagh",
     author: "Christopher Paolini",
     fileType: "epub",
@@ -994,7 +1028,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Crônicas de Duna ──────────────────────────────────────────────────
   {
-    id: "96",
+    id: "97",
     title: "Duna",
     author: "Frank Herbert",
     fileType: "epub",
@@ -1004,7 +1038,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "97",
+    id: "98",
     title: "Messias de Duna",
     author: "Frank Herbert",
     fileType: "epub",
@@ -1014,7 +1048,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "98",
+    id: "99",
     title: "Filhos de Duna",
     author: "Frank Herbert",
     fileType: "epub",
@@ -1024,7 +1058,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "99",
+    id: "100",
     title: "Imperador Deus de Duna",
     author: "Frank Herbert",
     fileType: "epub",
@@ -1034,7 +1068,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "100",
+    id: "101",
     title: "Hereges de Duna",
     author: "Frank Herbert",
     fileType: "epub",
@@ -1044,7 +1078,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "101",
+    id: "102",
     title: "Herdeiras de Duna",
     author: "Frank Herbert",
     fileType: "epub",
@@ -1054,7 +1088,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "102",
+    id: "103",
     title: "Caçadores de Duna",
     author: "Brian Herbert e Kevin J. Anderson",
     fileType: "epub",
@@ -1063,7 +1097,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "103",
+    id: "104",
     title: "Vermes da Areia de Duna",
     author: "Brian Herbert e Kevin J. Anderson",
     fileType: "epub",
@@ -1073,7 +1107,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "104",
+    id: "105",
     title: "Prelúdio de Duna",
     author: "Brian Herbert e Kevin J. Anderson",
     fileType: "epub",
@@ -1085,7 +1119,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Jogos Vorazes ─────────────────────────────────────────────────────
   {
-    id: "105",
+    id: "106",
     title: "Jogos Vorazes",
     author: "Suzanne Collins",
     fileType: "epub",
@@ -1095,7 +1129,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "106",
+    id: "107",
     title: "Em Chamas",
     author: "Suzanne Collins",
     fileType: "epub",
@@ -1105,7 +1139,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "107",
+    id: "108",
     title: "A Esperança",
     author: "Suzanne Collins",
     fileType: "epub",
@@ -1115,7 +1149,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "108",
+    id: "109",
     title: "A Cantiga dos Pássaros e das Serpentes",
     author: "Suzanne Collins",
     fileType: "epub",
@@ -1125,7 +1159,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "109",
+    id: "110",
     title: "Amanhecer na Colheita",
     author: "Suzanne Collins",
     fileType: "epub",
@@ -1137,7 +1171,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── As Crônicas do Subterrâneo ────────────────────────────────────────
   {
-    id: "110",
+    id: "111",
     title: "Gregor, o Guerreiro da Superfície",
     author: "Suzanne Collins",
     fileType: "epub",
@@ -1147,7 +1181,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "111",
+    id: "112",
     title: "Gregor e a Segunda Profecia",
     author: "Suzanne Collins",
     fileType: "epub",
@@ -1157,7 +1191,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "112",
+    id: "113",
     title: "Gregor e a Profecia de Sangue",
     author: "Suzanne Collins",
     fileType: "epub",
@@ -1167,7 +1201,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "113",
+    id: "114",
     title: "Gregor e as Marcas Secretas",
     author: "Suzanne Collins",
     fileType: "epub",
@@ -1177,7 +1211,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-06-09T00:00:00.000Z",
   },
   {
-    id: "114",
+    id: "115",
     title: "Gregor e o Código da Garra",
     author: "Suzanne Collins",
     fileType: "epub",
@@ -1189,7 +1223,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Trono de Vidro ────────────────────────────────────────────────────
   {
-    id: "115",
+    id: "116",
     title: "Trono de Vidro",
     author: "Sarah J. Maas",
     fileType: "epub",
@@ -1199,7 +1233,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-01T00:00:00.000Z",
   },
   {
-    id: "116",
+    id: "117",
     title: "Coroa da Meia-Noite",
     author: "Sarah J. Maas",
     fileType: "epub",
@@ -1209,7 +1243,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-01T00:00:00.000Z",
   },
   {
-    id: "117",
+    id: "118",
     title: "Herdeira do Fogo",
     author: "Sarah J. Maas",
     fileType: "epub",
@@ -1219,7 +1253,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-01T00:00:00.000Z",
   },
   {
-    id: "118",
+    id: "119",
     title: "Rainha das Sombras",
     author: "Sarah J. Maas",
     fileType: "epub",
@@ -1229,7 +1263,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-01T00:00:00.000Z",
   },
   {
-    id: "119",
+    id: "120",
     title: "Império de Tempestades",
     author: "Sarah J. Maas",
     fileType: "epub",
@@ -1239,7 +1273,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-01T00:00:00.000Z",
   },
   {
-    id: "120",
+    id: "121",
     title: "Império de Tempestades - 5.2",
     author: "Sarah J. Maas",
     fileType: "epub",
@@ -1249,7 +1283,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-01T00:00:00.000Z",
   },
   {
-    id: "121",
+    id: "122",
     title: "Reino de Cinzas",
     author: "Sarah J. Maas",
     fileType: "epub",
@@ -1261,7 +1295,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Sherlock Holmes ───────────────────────────────────────────────────
   {
-    id: "122",
+    id: "123",
     title: "Um Estudo em Vermelho",
     author: "Arthur Conan Doyle",
     fileType: "epub",
@@ -1271,7 +1305,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-01T00:00:00.000Z",
   },
   {
-    id: "123",
+    id: "124",
     title: "O Signo dos Quatro",
     author: "Arthur Conan Doyle",
     fileType: "epub",
@@ -1281,7 +1315,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-01T00:00:00.000Z",
   },
   {
-    id: "124",
+    id: "125",
     title: "O Cão dos Baskervilles",
     author: "Arthur Conan Doyle",
     fileType: "epub",
@@ -1291,7 +1325,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-01T00:00:00.000Z",
   },
   {
-    id: "125",
+    id: "126",
     title: "O Vale do Medo",
     author: "Arthur Conan Doyle",
     fileType: "epub",
@@ -1303,7 +1337,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── A Seleção ─────────────────────────────────────────────────────────
   {
-    id: "126",
+    id: "127",
     title: "A Seleção",
     author: "Kiera Cass",
     fileType: "epub",
@@ -1313,7 +1347,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "127",
+    id: "128",
     title: "A Elite",
     author: "Kiera Cass",
     fileType: "epub",
@@ -1323,7 +1357,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "128",
+    id: "129",
     title: "A Escolha",
     author: "Kiera Cass",
     fileType: "epub",
@@ -1333,7 +1367,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "129",
+    id: "130",
     title: "A Herdeira",
     author: "Kiera Cass",
     fileType: "epub",
@@ -1343,7 +1377,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "130",
+    id: "131",
     title: "A Coroa",
     author: "Kiera Cass",
     fileType: "epub",
@@ -1353,7 +1387,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "131",
+    id: "132",
     title: "Felizes para Sempre",
     author: "Kiera Cass",
     fileType: "epub",
@@ -1365,7 +1399,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── As Peças Infernais ────────────────────────────────────────────────
   {
-    id: "132",
+    id: "133",
     title: "Anjo Mecânico",
     author: "Cassandra Clare",
     fileType: "epub",
@@ -1375,7 +1409,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "133",
+    id: "134",
     title: "Príncipe Mecânico",
     author: "Cassandra Clare",
     fileType: "epub",
@@ -1385,7 +1419,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "134",
+    id: "135",
     title: "Princesa Mecânica",
     author: "Cassandra Clare",
     fileType: "epub",
@@ -1397,7 +1431,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Fallen ────────────────────────────────────────────────────────────
   {
-    id: "135",
+    id: "136",
     title: "Fallen",
     author: "Lauren Kate",
     fileType: "epub",
@@ -1407,7 +1441,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "136",
+    id: "137",
     title: "Tormenta",
     author: "Lauren Kate",
     fileType: "epub",
@@ -1417,7 +1451,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "137",
+    id: "138",
     title: "Paixão",
     author: "Lauren Kate",
     fileType: "epub",
@@ -1428,7 +1462,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   },
 
   {
-    id: "215",
+    id: "139",
     title: "Êxtase",
     author: "Lauren Kate",
     fileType: "epub",
@@ -1439,7 +1473,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   },
   // ── A Saga dos Corvos ─────────────────────────────────────────────────
   {
-    id: "138",
+    id: "140",
     title: "Os Garotos Corvos",
     author: "Maggie Stiefvater",
     fileType: "epub",
@@ -1449,7 +1483,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "139",
+    id: "141",
     title: "Ladrões de Sonhos",
     author: "Maggie Stiefvater",
     fileType: "epub",
@@ -1459,7 +1493,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "140",
+    id: "142",
     title: "Lírio Azul",
     author: "Maggie Stiefvater",
     fileType: "epub",
@@ -1469,7 +1503,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "141",
+    id: "143",
     title: "O Rei Corvo",
     author: "Maggie Stiefvater",
     fileType: "epub",
@@ -1481,7 +1515,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── After ─────────────────────────────────────────────────────────────
   {
-    id: "142",
+    id: "144",
     title: "After",
     author: "Anna Todd",
     fileType: "epub",
@@ -1491,7 +1525,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "143",
+    id: "145",
     title: "Depois da Verdade",
     author: "Anna Todd",
     fileType: "epub",
@@ -1501,7 +1535,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "144",
+    id: "146",
     title: "Depois do Desencontro",
     author: "Anna Todd",
     fileType: "epub",
@@ -1511,7 +1545,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "145",
+    id: "147",
     title: "Depois da Promessa",
     author: "Anna Todd",
     fileType: "epub",
@@ -1521,7 +1555,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "146",
+    id: "148",
     title: "A história de Hardin antes de Tessa",
     author: "Anna Todd",
     fileType: "epub",
@@ -1532,7 +1566,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   },
 
   {
-    id: "212",
+    id: "149",
     title: "Depois da Esperança",
     author: "Anna Todd",
     fileType: "epub",
@@ -1543,7 +1577,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   },
   // ── John Green ────────────────────────────────────────────────────────
   {
-    id: "147",
+    id: "150",
     title: "Quem é você, Alasca",
     author: "John Green",
     fileType: "epub",
@@ -1553,7 +1587,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "148",
+    id: "151",
     title: "O Teorema Katherine",
     author: "John Green",
     fileType: "epub",
@@ -1563,7 +1597,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "149",
+    id: "152",
     title: "Deixe a Neve Cair",
     author: "John Green",
     fileType: "epub",
@@ -1573,7 +1607,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "150",
+    id: "153",
     title: "Cidades De Papel",
     author: "John Green",
     fileType: "epub",
@@ -1583,7 +1617,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "151",
+    id: "154",
     title: "Will e Will, Um nome, Um Destino",
     author: "John Green",
     fileType: "epub",
@@ -1593,7 +1627,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "152",
+    id: "155",
     title: "A Culpa é das Estrelas",
     author: "John Green",
     fileType: "epub",
@@ -1603,7 +1637,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "153",
+    id: "156",
     title: "Tartarugas Até Lá Embaixo",
     author: "John Green",
     fileType: "epub",
@@ -1615,7 +1649,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Percy Jackson e os Olimpianos ─────────────────────────────────────
   {
-    id: "154",
+    id: "157",
     title: "O Ladrão de Raios",
     author: "Rick Riordan",
     fileType: "epub",
@@ -1625,7 +1659,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "155",
+    id: "158",
     title: "O Mar De Monstros",
     author: "Rick Riordan",
     fileType: "epub",
@@ -1635,7 +1669,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "156",
+    id: "159",
     title: "A Maldição do Titã",
     author: "Rick Riordan",
     fileType: "epub",
@@ -1645,7 +1679,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "157",
+    id: "160",
     title: "A Batalha no labirinto",
     author: "Rick Riordan",
     fileType: "epub",
@@ -1655,7 +1689,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "158",
+    id: "161",
     title: "O Ultimo Olimpiano",
     author: "Rick Riordan",
     fileType: "epub",
@@ -1667,7 +1701,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Red Queen ─────────────────────────────────────────────────────────
   {
-    id: "159",
+    id: "162",
     title: "A Rainha Vermelha",
     author: "Victoria Aveyard",
     fileType: "epub",
@@ -1677,7 +1711,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "160",
+    id: "163",
     title: "Espada de Vidro",
     author: "Victoria Aveyard",
     fileType: "epub",
@@ -1687,7 +1721,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "161",
+    id: "164",
     title: "A Prisão do Rei",
     author: "Victoria Aveyard",
     fileType: "epub",
@@ -1697,7 +1731,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "162",
+    id: "165",
     title: "Tempestade De Guerra",
     author: "Victoria Aveyard",
     fileType: "epub",
@@ -1707,7 +1741,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "163",
+    id: "166",
     title: "Coroa Cruel",
     author: "Victoria Aveyard",
     fileType: "epub",
@@ -1719,7 +1753,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Os Deuses de Argard ───────────────────────────────────────────────
   {
-    id: "164",
+    id: "167",
     title: "A espada do verao",
     author: "Rick Riordan",
     fileType: "epub",
@@ -1729,7 +1763,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "165",
+    id: "168",
     title: "O Martelo de Thor",
     author: "Rick Riordan",
     fileType: "epub",
@@ -1739,7 +1773,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-02T00:00:00.000Z",
   },
   {
-    id: "166",
+    id: "169",
     title: "O Navio dos Mortos",
     author: "Rick Riordan",
     fileType: "epub",
@@ -1751,7 +1785,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Acotar ────────────────────────────────────────────────────────────
   {
-    id: "167",
+    id: "170",
     title: "Corte de Espinhos e Rosas",
     author: "Sarah J. Maas",
     fileType: "epub",
@@ -1761,7 +1795,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-14T00:00:00.000Z",
   },
   {
-    id: "168",
+    id: "171",
     title: "Corte de Névoa e Fúria",
     author: "Sarah J. Maas",
     fileType: "epub",
@@ -1771,7 +1805,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-14T00:00:00.000Z",
   },
   {
-    id: "169",
+    id: "172",
     title: "Corte de Asas e Ruínas",
     author: "Sarah J. Maas",
     fileType: "epub",
@@ -1781,7 +1815,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-14T00:00:00.000Z",
   },
   {
-    id: "170",
+    id: "173",
     title: "Corte de Gelo e Estrelas",
     author: "Sarah J. Maas",
     fileType: "epub",
@@ -1793,7 +1827,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Entremundos ───────────────────────────────────────────────────────
   {
-    id: "171",
+    id: "174",
     title: "Entremundos",
     author: "Neil Gaiman",
     fileType: "epub",
@@ -1803,7 +1837,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-14T00:00:00.000Z",
   },
   {
-    id: "172",
+    id: "175",
     title: "Sonho de Prata",
     author: "Neil Gaiman",
     fileType: "epub",
@@ -1813,7 +1847,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-14T00:00:00.000Z",
   },
   {
-    id: "173",
+    id: "176",
     title: "A Roda da Eternidade",
     author: "Neil Gaiman",
     fileType: "epub",
@@ -1825,7 +1859,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Os Artifícios das Trevas ──────────────────────────────────────────
   {
-    id: "174",
+    id: "177",
     title: "Dama da Meia-Noite",
     author: "Cassandra Clare",
     fileType: "epub",
@@ -1835,7 +1869,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-15T00:00:00.000Z",
   },
   {
-    id: "175",
+    id: "178",
     title: "Senhor das Sombras",
     author: "Cassandra Clare",
     fileType: "epub",
@@ -1845,7 +1879,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-15T00:00:00.000Z",
   },
   {
-    id: "176",
+    id: "179",
     title: "Rainha do Ar e da Escuridão",
     author: "Cassandra Clare",
     fileType: "epub",
@@ -1857,7 +1891,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Uma Chama Entre as Cinzas ─────────────────────────────────────────
   {
-    id: "177",
+    id: "180",
     title: "Uma Chama Entre as Cinzas",
     author: "Sabaa Tahir",
     fileType: "epub",
@@ -1867,7 +1901,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-15T00:00:00.000Z",
   },
   {
-    id: "178",
+    id: "181",
     title: "Uma Tocha Na Escuridão",
     author: "Sabaa Tahir",
     fileType: "epub",
@@ -1879,7 +1913,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── A Maldição do Tigre ───────────────────────────────────────────────
   {
-    id: "179",
+    id: "182",
     title: "A Maldição do Tigre",
     author: "Colleen Houck",
     fileType: "epub",
@@ -1889,7 +1923,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "180",
+    id: "183",
     title: "O Resgate do Tigre",
     author: "Colleen Houck",
     fileType: "epub",
@@ -1899,7 +1933,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "181",
+    id: "184",
     title: "A Viagem do Tigre",
     author: "Colleen Houck",
     fileType: "epub",
@@ -1909,7 +1943,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "182",
+    id: "185",
     title: "O Destino do Tigre",
     author: "Colleen Houck",
     fileType: "epub",
@@ -1919,7 +1953,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "183",
+    id: "186",
     title: "O Sonho do Tigre",
     author: "Colleen Houck",
     fileType: "epub",
@@ -1929,7 +1963,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "184",
+    id: "187",
     title: "A Promessa do Tigre",
     author: "Colleen Houck",
     fileType: "epub",
@@ -1941,7 +1975,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── A Quinta Estação ──────────────────────────────────────────────────
   {
-    id: "185",
+    id: "188",
     title: "A Quinta Estação",
     author: "N. K. Jemisin",
     fileType: "epub",
@@ -1951,7 +1985,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "186",
+    id: "189",
     title: "O Portão do Obelisco",
     author: "N. K. Jemisin",
     fileType: "epub",
@@ -1961,7 +1995,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "187",
+    id: "190",
     title: "O Céu-de-Pedra",
     author: "N. K. Jemisin",
     fileType: "epub",
@@ -1973,7 +2007,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── A Rainha de Tearling ──────────────────────────────────────────────
   {
-    id: "188",
+    id: "191",
     title: "A Rainha de Tearling",
     author: "Erika Johansen",
     fileType: "epub",
@@ -1983,7 +2017,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-15T00:00:00.000Z",
   },
   {
-    id: "189",
+    id: "192",
     title: "A Invasão de Tearling",
     author: "Erika Johansen",
     fileType: "epub",
@@ -1993,7 +2027,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-15T00:00:00.000Z",
   },
   {
-    id: "190",
+    id: "193",
     title: "O Destino de Tearling",
     author: "Erika Johansen",
     fileType: "epub",
@@ -2005,7 +2039,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Assassin's creed ──────────────────────────────────────────────────
   {
-    id: "191",
+    id: "194",
     title: "Renascença",
     author: "Oliver Bowden",
     fileType: "epub",
@@ -2015,7 +2049,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "192",
+    id: "195",
     title: "Irmandade",
     author: "Oliver Bowden",
     fileType: "epub",
@@ -2025,7 +2059,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "193",
+    id: "196",
     title: "A Cruzada Secreta",
     author: "Oliver Bowden",
     fileType: "epub",
@@ -2035,7 +2069,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "194",
+    id: "197",
     title: "Renegado",
     author: "Oliver Bowden",
     fileType: "epub",
@@ -2045,7 +2079,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "195",
+    id: "198",
     title: "Bandeira Negra",
     author: "Oliver Bowden",
     fileType: "epub",
@@ -2055,7 +2089,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "196",
+    id: "199",
     title: "Submundo",
     author: "Oliver Bowden",
     fileType: "epub",
@@ -2065,7 +2099,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "197",
+    id: "200",
     title: "Guia Definitivo",
     author: "Oliver Bowden",
     fileType: "epub",
@@ -2076,7 +2110,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   },
 
   {
-    id: "214",
+    id: "201",
     title: "Revelações",
     author: "Oliver Bowden",
     fileType: "epub",
@@ -2087,7 +2121,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   },
   // ── Dragões de Éter ───────────────────────────────────────────────────
   {
-    id: "198",
+    id: "202",
     title: "Caçadores de Bruxas",
     author: "Raphael Draccon",
     fileType: "epub",
@@ -2097,7 +2131,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "199",
+    id: "203",
     title: "Corações de Neve",
     author: "Raphael Draccon",
     fileType: "epub",
@@ -2107,7 +2141,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "200",
+    id: "204",
     title: "Círculos de Chuva",
     author: "Raphael Draccon",
     fileType: "epub",
@@ -2119,7 +2153,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Trilogia Grisha ───────────────────────────────────────────────────
   {
-    id: "201",
+    id: "205",
     title: "Sombra e Ossos",
     author: "Leigh Bardugo",
     fileType: "epub",
@@ -2129,7 +2163,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "202",
+    id: "206",
     title: "Sol e Tormenta",
     author: "Leigh Bardugo",
     fileType: "epub",
@@ -2139,7 +2173,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-09-17T00:00:00.000Z",
   },
   {
-    id: "203",
+    id: "207",
     title: "Ruína e Ascensão",
     author: "Leigh Bardugo",
     fileType: "epub",
@@ -2151,7 +2185,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
 
   // ── Três Coroas Negras ────────────────────────────────────────────────
   {
-    id: "204",
+    id: "208",
     title: "Três Coroas Negras",
     author: "Kendare Blake",
     fileType: "epub",
@@ -2161,7 +2195,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-10-13T00:00:00.000Z",
   },
   {
-    id: "205",
+    id: "209",
     title: "Dois Reinos Sombrios",
     author: "Kendare Blake",
     fileType: "epub",
@@ -2171,7 +2205,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-10-13T00:00:00.000Z",
   },
   {
-    id: "206",
+    id: "210",
     title: "Cinco Destinos Sombrios",
     author: "Kendare Blake",
     fileType: "epub",
@@ -2181,7 +2215,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-10-13T00:00:00.000Z",
   },
   {
-    id: "207",
+    id: "211",
     title: "Rainhas de Fennbirn",
     author: "Kendare Blake",
     fileType: "epub",
@@ -2192,7 +2226,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   },
 
   {
-    id: "216",
+    id: "212",
     title: "Um Trono Negro",
     author: "Kendare Blake",
     fileType: "epub",
@@ -2203,7 +2237,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   },
   // ── As Provações de Apolo ─────────────────────────────────────────────
   {
-    id: "208",
+    id: "213",
     title: "O Oráculo Oculto",
     author: "Rick Riordan",
     fileType: "epub",
@@ -2213,7 +2247,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-10-13T00:00:00.000Z",
   },
   {
-    id: "209",
+    id: "214",
     title: "A Profecia das Sombras",
     author: "Rick Riordan",
     fileType: "epub",
@@ -2223,7 +2257,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-10-13T00:00:00.000Z",
   },
   {
-    id: "210",
+    id: "215",
     title: "O Labirinto de Fogo",
     author: "Rick Riordan",
     fileType: "epub",
@@ -2233,7 +2267,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     addedDate: "2026-10-13T00:00:00.000Z",
   },
   {
-    id: "211",
+    id: "216",
     title: "A Tumba do Tirano",
     author: "Rick Riordan",
     fileType: "epub",
@@ -2246,7 +2280,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
     // ── Daywalker ────────────────────────────────────────────────────────
 
 {
-  id: "212",
+  id: "217",
   title: "Daywalker 01",
   author: "Daywalker",
   fileType: "pdf",
@@ -2257,7 +2291,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   addedDate: "2026-12-29T00:00:00.000Z",
 },
 {
-  id: "213",
+  id: "218",
   title: "Daywalker 02",
   author: "Daywalker",
   fileType: "pdf",
@@ -2268,7 +2302,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   addedDate: "2026-12-29T00:00:00.000Z",
 },
 {
-  id: "214",
+  id: "219",
   title: "Daywalker 03",
   author: "Daywalker",
   fileType: "pdf",
@@ -2279,7 +2313,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   addedDate: "2026-12-29T00:00:00.000Z",
 },
 {
-  id: "215",
+  id: "220",
   title: "Daywalker 04",
   author: "Daywalker",
   fileType: "pdf",
@@ -2290,7 +2324,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   addedDate: "2026-12-29T00:00:00.000Z",
 },
 {
-  id: "216",
+  id: "221",
   title: "Daywalker 05",
   author: "Daywalker",
   fileType: "pdf",
@@ -2301,7 +2335,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   addedDate: "2026-12-29T00:00:00.000Z",
 },
 {
-  id: "217",
+  id: "222",
   title: "Daywalker 06",
   author: "Daywalker",
   fileType: "pdf",
@@ -2312,7 +2346,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   addedDate: "2026-12-29T00:00:00.000Z",
 },
 {
-  id: "218",
+  id: "223",
   title: "Daywalker 07",
   author: "Daywalker",
   fileType: "pdf",
@@ -2323,7 +2357,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   addedDate: "2026-12-29T00:00:00.000Z",
 },
 {
-  id: "219",
+  id: "224",
   title: "Daywalker 08",
   author: "Daywalker",
   fileType: "pdf",
@@ -2334,7 +2368,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   addedDate: "2026-12-29T00:00:00.000Z",
 },
 {
-  id: "220",
+  id: "225",
   title: "Daywalker 09",
   author: "Daywalker",
   fileType: "pdf",
@@ -2345,7 +2379,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   addedDate: "2026-12-29T00:00:00.000Z",
 },
 {
-  id: "221",
+  id: "226",
   title: "Daywalker 10",
   author: "Daywalker",
   fileType: "pdf",
@@ -2356,7 +2390,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   addedDate: "2026-12-29T00:00:00.000Z",
 },
 {
-  id: "222",
+  id: "227",
   title: "Daywalker 11",
   author: "Daywalker",
   fileType: "pdf",
@@ -2367,7 +2401,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   addedDate: "2026-12-29T00:00:00.000Z",
 },
 {
-  id: "223",
+  id: "228",
   title: "Daywalker 12",
   author: "Daywalker",
   fileType: "pdf",
@@ -2378,7 +2412,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   addedDate: "2026-12-29T00:00:00.000Z",
 },
 {
-  id: "224",
+  id: "229",
   title: "Daywalker 13",
   author: "Daywalker",
   fileType: "pdf",
@@ -2389,7 +2423,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   addedDate: "2026-12-29T00:00:00.000Z",
 },
 {
-  id: "225",
+  id: "230",
   title: "Daywalker 14",
   author: "Daywalker",
   fileType: "pdf",
@@ -2400,7 +2434,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   addedDate: "2026-12-29T00:00:00.000Z",
 },
 {
-  id: "226",
+  id: "231",
   title: "Daywalker 15",
   author: "Daywalker",
   fileType: "pdf",
@@ -2411,7 +2445,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   addedDate: "2026-12-29T00:00:00.000Z",
 },
 {
-  id: "227",
+  id: "232",
   title: "Daywalker 16",
   author: "Daywalker",
   fileType: "pdf",
@@ -2422,7 +2456,7 @@ const RAW_PRELOADED_BOOKS: Book[] = [
   addedDate: "2026-12-29T00:00:00.000Z",
 },
 {
-  id: "228",
+  id: "233",
   title: "Daywalker 17",
   author: "Daywalker",
   fileType: "pdf",
